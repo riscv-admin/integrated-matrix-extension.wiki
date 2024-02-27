@@ -2,8 +2,9 @@
 
 ### 2024/02/26 <a name="20240212"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/comparison_A_E.pdf)
+  * [Video](https://zoom.us/rec/share/iNn1BBE4JrXNNB-jH1UTE6nUJCafOJr7XT-7E6B-exzpmlDC2COM9oghjhxYjlLe.3gBMs69RvRUXNhMI)
   * Agenda
-    * Andestech analysis of Options A-E
+    * AndesTechnologies analysis of Options A-E
 
 ### 2024/02/12 <a name="20240212"></a>
   * [Slides](https://drive.google.com/file/d/1RC2RZwX8IJctRgNOlq78xojyPoqiF_q5/view?usp=sharing)
