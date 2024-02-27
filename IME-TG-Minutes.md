@@ -8,4 +8,10 @@
     * Qualitative vs Quantitative approaches
     * Metrics and workloads 
 
+### 2024/02/26 <a name="20240212"></a>
+  * [Slides]()
+  * [Video](https://zoom.us/rec/share/iNn1BBE4JrXNNB-jH1UTE6nUJCafOJr7XT-7E6B-exzpmlDC2COM9oghjhxYjlLe.3gBMs69RvRUXNhMI)
+  * Agenda
+    * Andestech analysis of Options A-E
+
 
