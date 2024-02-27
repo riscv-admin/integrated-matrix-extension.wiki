@@ -1,8 +1,7 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/02/26 <a name="20240212"></a>
-  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/commit/089092c4d69404ef25c038081519bb0c3dadfcd7)
-  * [Video](https://zoom.us/rec/share/iNn1BBE4JrXNNB-jH1UTE6nUJCafOJr7XT-7E6B-exzpmlDC2COM9oghjhxYjlLe.3gBMs69RvRUXNhMI)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/comparison_A_E.pdf)
   * Agenda
     * Andestech analysis of Options A-E
 
