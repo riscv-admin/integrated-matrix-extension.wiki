@@ -1,6 +1,6 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/02/26 <a name="20240212"></a>
+### 2024/02/26 <a name="20240226"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/comparison_A_E.pdf)
   * [Video](https://zoom.us/rec/share/EWYN6tuYisXf09-j92rKWyECKkuRRJJb62VQeWlof9Er2az9ivXr2ExfG5VZ1f16.oNrxZ3iIzscS59yg)
   * Agenda
