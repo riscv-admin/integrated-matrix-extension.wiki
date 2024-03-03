@@ -4,7 +4,7 @@
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/comparison_A_E.pdf)
   * [Video](https://zoom.us/rec/share/EWYN6tuYisXf09-j92rKWyECKkuRRJJb62VQeWlof9Er2az9ivXr2ExfG5VZ1f16.oNrxZ3iIzscS59yg)
   * Agenda
-    * Andes Tech's analysis of Options A-E 
+    * Andes Tech's analysis of Options A-E [Analysis program](https://github.com/CN-Ke/IME_Evaluation/tree/main)
     * [Article](https://arxiv.org/pdf/2010.14373.pdf) about the analysis of Matrix extensions
 
 ### 2024/02/12 <a name="20240212"></a>
