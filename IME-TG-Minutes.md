@@ -6,7 +6,9 @@
   * Agenda
     * Andes Tech's analysis of Options A-E 
       * [Analysis Program](https://github.com/CN-Ke/IME_Evaluation/tree/main)
+    * Strawman for IME Option A [PDF](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/minutes/2024/2024-02-26/Option_A.pdf) (Jose Moreira, IBM)
     * [Article](https://arxiv.org/pdf/2010.14373.pdf) about the analysis of Matrix extensions
+    
 
 ### 2024/02/12 <a name="20240212"></a>
   * [Slides](https://drive.google.com/file/d/1RC2RZwX8IJctRgNOlq78xojyPoqiF_q5/view?usp=sharing)
