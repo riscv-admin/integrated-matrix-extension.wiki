@@ -1,5 +1,17 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
+### 2024/03/11 <a name="20240311"></a>
+  * [Slides](TBD)
+  * [Video](TBD)
+  * Agenda
+    * Chair/Vice-chair selection update 
+    * Moving forward on qualitative analysis
+      * Computational Intensity
+      * Locality evaluation
+    * Presentation
+      * Matrix Tile Extension: Portable ISA For Vector-Integrated Matrix Unit
+      * Erich Focht (NEC) and Marc Casas (BSC)
+ 
 ### 2024/02/26 <a name="20240226"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/comparison_A_E.pdf)
   * [Video](https://zoom.us/rec/share/EWYN6tuYisXf09-j92rKWyECKkuRRJJb62VQeWlof9Er2az9ivXr2ExfG5VZ1f16.oNrxZ3iIzscS59yg)
