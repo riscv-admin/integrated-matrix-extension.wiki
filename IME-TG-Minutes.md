@@ -2,7 +2,7 @@
 
 ### 2024/03/11 <a name="20240311"></a>
   * [Slides](TBD)
-  * [Video](TBD)
+  * [Video](https://zoom.us/rec/share/shLW5iukmygL2EwqtYNvfJFcbmSDyvgtpqqHduQf-1wh5-SARXRiqQvWL6-OVPjl.j1W0euyBadoVuG7i)
   * Agenda
     * Chair/Vice-chair selection update 
     * Moving forward on qualitative analysis
