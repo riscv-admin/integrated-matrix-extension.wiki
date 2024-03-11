@@ -17,7 +17,7 @@
     * Moving forward on qualitative analysis
       * Computational Intensity
       * Locality evaluation
-    * NEC + BSC Presentation
+    * [NEC + BSC Presentation](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/MTE_Portable_Intrinsics_IME_TG_20240311.pdf)
       * Matrix Tile Extension: Portable ISA For Vector-Integrated Matrix Unit
       * Erich Focht (NEC) and Marc Casas (BSC)
  
