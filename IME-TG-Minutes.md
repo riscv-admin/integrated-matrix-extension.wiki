@@ -4,7 +4,7 @@
   * [Slides](TBD)
   * [Video](TBD)
   * Agenda
-    * NEC + BSC Presentation (continuation)
+    * [NEC + BSC Presentation](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/MTE_Portable_Intrinsics_IME_TG_20240311.pdf) (continuation)
       * Matrix Tile Extension: Portable ISA For Vector-Integrated Matrix Unit
       * Erich Focht (NEC) and Marc Casas (BSC)
     * Greg Favor considerations on uArch aspects of the IME design
