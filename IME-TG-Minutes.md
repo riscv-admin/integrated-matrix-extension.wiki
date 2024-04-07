@@ -1,8 +1,8 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/04/07 (Next) <a name="20240407"></a>
-  * [Slides](TBD)
-  * [Video](TBD)
+  * Slides(TBD)
+  * Video(TBD)
   * Agenda
     * Greg Favor considerations on uArch aspects of the IME design
     * Consolidation of the group work and path forward
