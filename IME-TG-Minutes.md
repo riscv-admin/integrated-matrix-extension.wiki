@@ -7,7 +7,7 @@
     * Greg Favor considerations on uArch aspects of the IME design
     * Consolidation of the group work and path forward
 
-### 2024/03/25 (Next) <a name="20240325"></a>
+### 2024/03/25 <a name="20240325"></a>
   * [Slides](TBD)
   * [Video](TBD)
   * Agenda
