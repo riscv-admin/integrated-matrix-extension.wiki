@@ -8,13 +8,12 @@
     * Consolidation of the group work and path forward
 
 ### 2024/03/25 <a name="20240325"></a>
-  * [Slides](TBD)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/MTE%20Portable%20Intrinsics%20IME%20TG%2020240325.pdf)
   * [Video](TBD)
   * Agenda
     * [NEC + BSC Presentation](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/MTE%20Portable%20Intrinsics%20IME%20TG%2020240325.pdf) (cont.)
       * Matrix Tile Extension: Portable ISA For Vector-Integrated Matrix Unit
       * Erich Focht (NEC) and Marc Casas (BSC)
-    * Greg Favor considerations on uArch aspects of the IME design
 
 ### 2024/03/11 <a name="20240311"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240311-IMETG.pdf)
