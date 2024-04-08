@@ -10,7 +10,7 @@
 
 ### 2024/03/25 <a name="20240325"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/MTE%20Portable%20Intrinsics%20IME%20TG%2020240325.pdf)
-  * [Video](TBD)
+  * [Video](https://zoom.us/rec/share/Jx5uZ_gkuwwLqMP_L6eN5xlI4Ci0V2YGZaxAarrOKY2VK1H-e2BAPTRc08VJR7W8.YcMpdNQahvang-zK?startTime=1711379017000)
   * Agenda
     * [NEC + BSC Presentation](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/MTE%20Portable%20Intrinsics%20IME%20TG%2020240325.pdf) (cont.)
       * Matrix Tile Extension: Portable ISA For Vector-Integrated Matrix Unit
