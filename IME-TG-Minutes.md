@@ -1,12 +1,17 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/04/08 (Next) <a name="20240408"></a>
+### 2024/04/22 (Next) <a name="20240423"></a>
   * Slides(TBD)
-  * Video(TBD)
+  * Video (TBD)
   * Agenda
-    * Greg Favor considerations on uArch aspects of the IME design.
     * Consolidation of the group's work and path forward.
     * Quick analysis of the impact of the architectural options on packing (if time allows).
+
+### 2024/04/08 (Next) <a name="20240408"></a>
+  * Slides(TBD)
+  * Video
+  * Agenda
+    * Greg Favor's considerations of uArch aspects of the IME design.
 
 ### 2024/03/25 <a name="20240325"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/MTE%20Portable%20Intrinsics%20IME%20TG%2020240325.pdf)
