@@ -1,15 +1,15 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/04/22 (Next) <a name="20240423"></a>
+### 2024/04/23 (Next) <a name="20240423"></a>
   * Slides(TBD)
   * Video (TBD)
   * Agenda
     * Consolidation of the group's work and path forward.
-    * Quick analysis of the impact of the architectural options on packing (if time allows).
+    * Quick analysis of the impact of the architectural options on packing.
 
-### 2024/04/08 (Next) <a name="20240408"></a>
+### 2024/04/08  <a name="20240408"></a>
   * Slides(TBD)
-  * Video
+  * [Video](https://zoom.us/rec/share/hy1GkldDOn4dJd9vsPJhbBRVwePk1CIldnDrQkzpRSQmaditjjpuH34vr5nucW8A.9ACkXZ0hztSRT7Ql?startTime=1712589817000)
   * Agenda
     * Greg Favor's considerations of uArch aspects of the IME design.
 
