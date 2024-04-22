@@ -5,7 +5,7 @@
   * [Video](TBD)
   * Agenda(TBD)
 
-### 2024/04/22 (Next) <a name="20240422"></a>
+### 2024/04/22 <a name="20240422"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240422-IMETG.pdf)
   * Video (TBD)
   * Agenda
