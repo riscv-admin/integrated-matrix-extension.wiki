@@ -1,12 +1,12 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/04/22 (Next) <a name="20240422"></a>
-  * Slides(TBD)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240422-IMETG.pdf)
   * Video (TBD)
   * Agenda
-    * Consolidation of the group's work and path forward.
-    * Quick analysis of the impact of the architectural options on packing.
-
+    * Revisiting what we have achieved so far
+    * Definition of gaps, agenda, and working groups
+ 
 ### 2024/04/08  <a name="20240408"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/IME%20Quant%20Eval%20slides%20040824.pdf)
   * [Video](https://zoom.us/rec/share/hy1GkldDOn4dJd9vsPJhbBRVwePk1CIldnDrQkzpRSQmaditjjpuH34vr5nucW8A.9ACkXZ0hztSRT7Ql?startTime=1712589817000)
