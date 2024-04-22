@@ -8,7 +8,7 @@
     * Quick analysis of the impact of the architectural options on packing.
 
 ### 2024/04/08  <a name="20240408"></a>
-  * Slides(TBD)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/IME%20Quant%20Eval%20slides%20040824.pdf)
   * [Video](https://zoom.us/rec/share/hy1GkldDOn4dJd9vsPJhbBRVwePk1CIldnDrQkzpRSQmaditjjpuH34vr5nucW8A.9ACkXZ0hztSRT7Ql?startTime=1712589817000)
   * Agenda
     * Greg Favor's considerations of uArch aspects of the IME design.
