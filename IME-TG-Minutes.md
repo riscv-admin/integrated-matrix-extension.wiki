@@ -6,7 +6,7 @@
   * Agenda
     * Definition of the group's schedule for 2024
     * Update on workgroups definition
-    * [CN-Ke] Presentation on Cache and DRAM metrics
+    * [CN-Ke] Andes presentation on Cache and DRAM metrics
 
 ### 2024/04/22 <a name="20240422"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240422-IMETG.pdf)
