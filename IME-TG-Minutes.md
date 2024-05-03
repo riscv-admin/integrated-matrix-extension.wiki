@@ -6,6 +6,7 @@
   * Agenda
     * Definition of the group's schedule for 2024
     * Update on workgroups definition
+    * Update on workloads and benchmarking 
     * [CN.Ke] Andes presentation on Cache and DRAM metrics
 
 ### 2024/04/22 <a name="20240422"></a>
