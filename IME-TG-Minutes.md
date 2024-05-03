@@ -101,7 +101,7 @@ Before the creation of the IME TG, we had a number of meetings at the SIG Vector
   * Agenda
     * Continue overview of possible vector-matrix extension approaches - That is, matrix extensions that only use the current architected vector registers to store matrices; time permitting include comparison with attached matrix facility approach
 
-### 2023/10/11 <a name="20231002"></a>
+### 2023/10/02 <a name="20231002"></a>
   * [Slides](https://github.com/riscv-admin/vector/tree/main/minutes/2023/2023-10-02/Matrix_2023-OCT-02.pdf)
   * Agenda
     * Overview of possible vector-matrix extension approaches - That is, matrix extensions that only use the current architected vector registers to store matrices
