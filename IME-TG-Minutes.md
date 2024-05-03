@@ -60,6 +60,7 @@
 
 ***
 Before the creation of the IME TG, we had a number of meetings at the SIG Vector TG that covered material related to the IME architecture. In order to avoid people jumping from one TG to another, we copied those SIG Vector minutes related to IME architecture below.
+***
 
 ### 2023/12/11 <a name="20231211"></a>
   * [Video](https://drive.google.com/file/d/1c0rhauoXrBlKz92-Cix74e2sV0RQ4F0r/view?usp=drive_link)
