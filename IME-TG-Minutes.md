@@ -50,7 +50,6 @@
     * Strawman for IME Option A [PDF](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/minutes/2024/2024-02-26/Option_A.pdf) (Jose Moreira, IBM)
     * [Article](https://arxiv.org/pdf/2010.14373.pdf) about the analysis of Matrix extensions
     
-
 ### 2024/02/12 <a name="20240212"></a>
   * [Slides](https://drive.google.com/file/d/1RC2RZwX8IJctRgNOlq78xojyPoqiF_q5/view?usp=sharing)
   * [Video](https://zoom.us/rec/play/lfSLhI-bvHz8CAIJRsrdWO5ruIsI2He7K4mWk5dbzvmA0hYWJ0pcTrWyTozgfvFrhc-tF0YZSD7MW_68.r_A5vaUV56XfW2cr?canPlayFromShare=true&from=share_recording_detail&continueMode=true&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2F0b5chXLwHwqA9Xreazdb6O2VeZqO9Kf-rynDxsxMwbI3OxEpb1ULAeQNSF3jS6Vn.w3Aq3nZwiOGMyGXp)
@@ -60,5 +59,28 @@
     * Metrics and workloads 
 
 
+***
 
+
+
+231211
+•	[Zoom recording](https://drive.google.com/file/d/1c0rhauoXrBlKz92-Cix74e2sV0RQ4F0r/view?usp=drive_link)
+•	Update on status of Integrated Matrix Extensions (IME) Task Group proposal.
+•	Thoughts on variants for RISC-V matrix extensions
+•	Thoughts on sparsity support for RISC-V matrix extensions
+231127
+•	[Zoom recording](https://drive.google.com/file/d/1Af9TfZFgrcvwtPcvr0LKqhRVkS05a5HW/view?usp=drive_link)
+•	Update on status of Integrated Matrix Facility (IMF) Task Group proposal.
+•	Thoughts on variants for RISC-V matrix extensions
+•	Thoughts on sparsity support for RISC-V matrix extensions
+231030
+•	[Zoom recording](https://zoom.us/rec/share/9EJCNLg9IVSFIQojhlDhCIoVdtn7eb9miSNdrArYDs5fBs0a4iE3_8QIVp21X0uu.hi7egNn4mTfnSwfY?startTime=1698678129000)
+•	Vote for proposing the creation of the Integrated Matrix Facility (IMF) Task Group 
+•	Presentation by Abel Bernabeu on Option D for IMF: [PDF](https://github.com/riscv-admin/vector/blob/main/minutes/2023/2023-10-30/option-d.pdf)
+231016
+•	Presentation from AndesTech on their work on matrix extensions: [PDF](https://github.com/riscv-admin/vector/blob/main/minutes/2023/2023-10-16/231016_V_SIG_AMM_rel.pdf), [Zoom recording](https://zoom.us/rec/share/wpfWiwdDUwOuQvMYk6-xISeFXP7R24RNxDx1_YRt-pLlXPXJ22Loc5sM4UwV9sZg.P7jho0V0eChMemK_?startTime=1697468598000)
+231011
+•	Continue overview of possible vector-matrix extension approaches - That is, matrix extensions that only use the current architected vector registers to store matrices; time permitting include comparison with attached matrix facility approach (Jose and Abel): [PDF](https://github.com/riscv-admin/vector/tree/main/minutes/2023/2023-10-11/Matrix_2023-OCT-11.pdf), [Zoom recording](https://zoom.us/rec/share/-FxM9kqs8mI0lYF8kMAwaP8AtG_dOz-UZLYXZ1W4kkpUcrGoGxCiVGcbFmQOkpD6.BjPdFBAcP2FJ9Ndw?startTime=1697036608000)
+231002
+•	Overview of possible vector-matrix extension approaches - That is, matrix extensions that only use the current architected vector registers to store matrices (Jose and Abel): [PDF](https://github.com/riscv-admin/vector/tree/main/minutes/2023/2023-10-02/Matrix_2023-OCT-02.pdf), [Zoom recording](https://zoom.us/rec/share/I8JOwNXuUMt_mo4w4Jc_OQyyiW7m661AHAZ8RigzI0WfomqcWpiLnh1lShQlOy5N.efRoQP3Hq_tTI1C9?startTime=1696258884000)
 
