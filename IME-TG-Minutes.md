@@ -1,6 +1,6 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/05/06 (Next) <a name="20240506"></a>
+### 2024/05/06  <a name="20240506"></a>
   * Slides(TBD)
   * Video(TBD)
   * Agenda
@@ -8,6 +8,9 @@
     * Update on workgroups definition
     * Update on workloads and benchmarking 
     * [CN.Ke] Andes presentation on Cache and DRAM metrics
+  * Discussion
+    * Workloads for the architecture evaluation were discussed.  Greg proposed using MLPerf, and the group agreed to use it as a reference for ML workloads. ConvBench and IBM POWER10 ML model profiling will still be available for those interested. As for HPC, GEMM-based OpenBLIS was discussed, and it was agreed that it should also be a reference.
+     * Memory access evaluation. CN.Ke extended the work on burst analysis to caches and discussed the impact on the various architectural options. It also proposed a new matrix transpose instruction. 
 
 ### 2024/04/22 <a name="20240422"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240422-IMETG.pdf)
