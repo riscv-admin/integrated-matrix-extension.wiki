@@ -1,7 +1,7 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/05/20 <a name="20240520"></a>
-  * Slides(TBD)
+  * Slides (TBD)
   * Video (TBD)
   * Agenda (TBD)
 
