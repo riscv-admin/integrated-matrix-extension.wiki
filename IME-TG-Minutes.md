@@ -1,7 +1,7 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/05/06  <a name="20240506"></a>
-  * Slides(TBD)
+  * Slides()
   * Video(TBD)
   * Agenda
     * Definition of the group's schedule for 2024
