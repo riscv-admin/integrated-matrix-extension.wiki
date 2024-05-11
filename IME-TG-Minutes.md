@@ -70,7 +70,7 @@
     * Metrics and workloads 
 
 ***
-Before the creation of the IME TG, we had a number of meetings at the SIG Vector TG that covered material related to the IME architecture. In order to avoid people jumping from one TG to another, we copied those SIG Vector minutes related to IME architecture below.
+Before the creation of the IME TG, we had a number of meetings at the SIG Vector group that covered material related to the IME architecture. In order to avoid people jumping from one TG to another, we copied those SIG Vector minutes related to IME architecture below.
 ***
 
 ### 2023/12/11 <a name="20231211"></a>
