@@ -1,12 +1,16 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/05/20 (Next) <a name="20240520"></a>
-  * Slides (TBD)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240520-IMETG.pdf)
   * Video (TBD)
   * Agenda 
     * Update on TG Chair/Vice-chair selection
     * Update on TG schedule
     * Kick-off on matrix data type and geometry configuration
+  * Discussion
+    * The group roadmap was revisited and updated. 
+    * Abel and Greg pointed out that new Matrix CSRs MCSRs) adds new architectural state and does not reuse what is already in RVV. Options would be: (a) adopt larger instructions; (b) try harder to re-use what is in RVV by passing information through scalar registers (Guido's group is working on this). 
+    * Jose suggested calling Matrix Operation Shape (ms). Steven suggested generalizing that to any matrix operation. The slides have been updated as suggested. Steven also suggested the possibility that, at execution time, the architecture would assign physical registers to logical registers depending on the number of physical registers available. 
 
 ### 2024/05/06  <a name="20240506"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240506-IMETG.pdf)
