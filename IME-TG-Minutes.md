@@ -3,7 +3,10 @@
 ### 2024/05/20 (Next) <a name="20240520"></a>
   * Slides (TBD)
   * Video (TBD)
-  * Agenda (TBD)
+  * Agenda 
+    * Update on TG Chair/Vice-chair selection
+    * Update on TG schedule
+    * Kick-off on matrix data type and geometry configuration
 
 ### 2024/05/06  <a name="20240506"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240506-IMETG.pdf)
