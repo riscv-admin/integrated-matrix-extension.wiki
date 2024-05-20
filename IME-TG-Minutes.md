@@ -7,7 +7,7 @@
 
 ### 2024/05/20  <a name="20240520"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240520-IMETG.pdf)
-  * Video (TBD)
+  * [Video](https://zoom.us/rec/share/zDpuA7y6GYemXz7E7hJQvx6gNgnCWTLYkbS_o5coFWfCTCx9IISLQTSuA_CGacr5.iYNEDCUi2w19GRvh)
   * Agenda 
     * Update on TG Chair/Vice-chair selection
     * Update on TG schedule
