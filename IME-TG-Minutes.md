@@ -19,7 +19,7 @@
 
 ### 2024/05/06  <a name="20240506"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240506-IMETG.pdf)
-  * Video(TBD)
+  * [Video](https://zoom.us/rec/share/mccQJwjjrnR9EZpYAxJ4l3k9NbewAnEth42grRFv-uD8tnMS-3Uq9nPfIHoZXHpH.hpInawZWJRqLe0fr)
   * Agenda
     * Definition of the group's schedule for 2024
     * Update on workgroups definition
