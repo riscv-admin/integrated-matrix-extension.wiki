@@ -15,7 +15,7 @@
   * Discussion
     * The group roadmap was revisited and updated. 
     * Abel and Greg pointed out that new Matrix CSRs (MCSRs) add new architectural state and do not reuse what is already in RVV. Options would be: (a) adopt larger instructions to enable matrix type/shape encoding; (b) try harder to re-use what is in RVV by, for example, passing type/shape information through scalar registers (Guido's group is working on this). 
-    * Jose suggested calling Matrix Operation Shape (ms). Steven suggested generalizing that to any matrix operation. The slides have been updated as suggested. Steven also suggested the possibility that, at execution time, the architecture would assign physical registers to logical registers depending on the number of physical vector registers available. 
+    * Jose suggested calling Matrix Operation Shape (ms). Steve suggested generalizing that to any matrix operation. The slides have been updated as suggested. Steve also suggested the possibility that, at execution time, the architecture would assign physical registers to logical registers depending on the number of physical vector registers available. 
 
 ### 2024/05/06  <a name="20240506"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/240506-IMETG.pdf)
