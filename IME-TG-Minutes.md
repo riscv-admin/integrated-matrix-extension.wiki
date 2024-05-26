@@ -1,9 +1,17 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
+### 2024/06/03 (Next) <a name="20240617"></a>
+  * Slides(TBD)
+  * Video (TBD)
+  * Agenda
+     * [CN Ke] Discussion and Andes Option E and Cache Variant
+
 ### 2024/06/03 (Next) <a name="20240603"></a>
   * Slides(TBD)
   * Video (TBD)
-  * Agenda (TBD)
+  * Agenda
+     * [Jose Moreira] RV Execution Model 
+     * [Jose Moreira] Discussion on architectural option metrics
 
 ### 2024/05/20  <a name="20240520"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240520-IMETG.pdf)
