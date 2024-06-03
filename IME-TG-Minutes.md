@@ -12,7 +12,7 @@
   * Agenda
      * [[Jose Moreira] Detailing architectural Option C*](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Option_C_Common_Type_Variant.pdf)
   * Discussion
-     * Jose proposed a variation of Option C (called C*) in which tiles (size lambaˆ2) are encoded into vector registers. It allows the microkernel to load as many matrix tiles as possible depending on the size of the architected vector registers. Tile multiplications encode the tiles into vectors in an outer-product style as operands. Tile load and multiplication are controlled using a set of three nestling loops, which use an instruction to determine the number of ml, nl, and kl elements to load, zeroing the remaining positions of the vector registers. This approach may enable portability across architecture generations. 
+     * Jose proposed a variation of Option C (called C*) in which tiles (size lambaˆ2) are encoded into vector registers. It allows the microkernel to load as many matrix tiles as possible depending on the size of the architected vector registers. Tile multiplication takes vector-encoded tiles as operands and performs outer-product multiple-accumulate. Tile loads are controlled using a set of three nesting loops, which use a special instruction to determine the number of ml, nl, and kl elements to load, zeroing the remaining positions of the vector registers. This approach may enable portability across architecture generations. 
      
 ### 2024/05/20  <a name="20240520"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240520-IMETG.pdf)
