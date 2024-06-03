@@ -1,12 +1,12 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/06/17 (Future) <a name="20240617"></a>
+### 2024/06/17 (Next) <a name="20240617"></a>
   * Slides(TBD)
   * Video (TBD)
   * Agenda
      * [CN Ke] Detailing of Andes Option E and Cache Variant
 
-### 2024/06/03 (Next) <a name="20240603"></a>
+### 2024/06/03  <a name="20240603"></a>
   * Slides(TBD)
   * Video (TBD)
   * Agenda
