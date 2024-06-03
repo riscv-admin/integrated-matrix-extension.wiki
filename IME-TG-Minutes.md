@@ -10,7 +10,7 @@
   * Slides(TBD)
   * Video (TBD)
   * Agenda
-     * [Jose Moreira] Detailing on architectural Option C
+     * [[Jose Moreira] Detailing on architectural Option C](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Option_C_Common_Type_Variant.pdf)
 
 ### 2024/05/20  <a name="20240520"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240520-IMETG.pdf)
