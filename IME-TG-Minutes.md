@@ -10,8 +10,7 @@
   * Slides(TBD)
   * Video (TBD)
   * Agenda
-     * [Jose Moreira] Matrix Extension execution model 
-     * [Jose Moreira] Discussion on architectural option metrics
+     * [Jose Moreira] Discussion on architectural Option C
 
 ### 2024/05/20  <a name="20240520"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240520-IMETG.pdf)
