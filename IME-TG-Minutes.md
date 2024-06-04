@@ -7,7 +7,7 @@
      * [CN Ke] Detailing of Andes Option E and Cache Variant
 
 ### 2024/06/03  <a name="20240603"></a>
-  * Slides(TBD)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240603-IMETG.pdf)
   * Video (TBD)
   * Agenda
      * [[Jose Moreira] Detailing architectural Option C*](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Option_C_Common_Type_Variant.pdf)
