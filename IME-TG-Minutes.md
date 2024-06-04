@@ -8,7 +8,7 @@
 
 ### 2024/06/03  <a name="20240603"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240603-IMETG.pdf)
-  * Video (TBD)
+  * [Video](https://zoom.us/rec/share/Kv8DBj56KvkLYsI3kF0_Uue8JifCCQM2PTMGoKB6kb-V-qH6QmVWZQgBstHxedGa.g88UjCy_ufxOc6Na?startTime=1717427139000)
   * Agenda
      * [[Jose Moreira] Detailing architectural Option C*](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Option_C_Common_Type_Variant.pdf)
   * Discussion
