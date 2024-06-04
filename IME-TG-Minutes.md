@@ -4,7 +4,7 @@
   * Slides(TBD)
   * Video (TBD)
   * Agenda
-     * [CN Ke] Detailing of Andes Option E and Cache Variant
+     * TBD
 
 ### 2024/06/03  <a name="20240603"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240603-IMETG.pdf)
