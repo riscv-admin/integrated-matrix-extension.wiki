@@ -4,12 +4,15 @@
   * Slides(TBD)
   * Video (TBD)
   * Agenda
-     * [Jose Moreira] Analysis of mixed data-types in architectural Option C*.
+     * Update on TG schedule
+     * Revisiting CI under a datatype glass
+     * [Jose Moreira] Analysis of mixed data types in architectural Option C*.
 
 ### 2024/06/03  <a name="20240603"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240603-IMETG.pdf)
   * [Video](https://zoom.us/rec/share/Kv8DBj56KvkLYsI3kF0_Uue8JifCCQM2PTMGoKB6kb-V-qH6QmVWZQgBstHxedGa.g88UjCy_ufxOc6Na?startTime=1717427139000)
   * Agenda
+     * 
      * [[Jose Moreira] Detailing architectural Option C*](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Option_C_Common_Type_Variant.pdf)
   * Discussion
      * Jose proposed a variation of Option C (called C*) in which tiles (size lambaˆ2) are encoded into vector registers. It allows the microkernel to load as many matrix tiles as possible depending on the size of the architected vector registers. Tile multiplication takes vector-encoded tiles as operands and performs outer-product multiple-accumulate. Tile loads are controlled using a set of three nesting loops, which use a special instruction to determine the number of ml, nl, and kl elements to load, zeroing the remaining positions of the vector registers. This approach may enable portability across architecture generations. 
