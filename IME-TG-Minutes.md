@@ -1,6 +1,13 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/06/17 (Next) <a name="20240617"></a>
+### 2024/06/17 (Next) <a name="20240701"></a>
+  * Slides(TBD)
+  * Video (TBD)
+  * Agenda
+     * Update on TG schedule
+     * [Andes] Option E analysis.
+
+### 2024/06/17  <a name="20240617"></a>
   * Slides(TBD)
   * Video (TBD)
   * Agenda
