@@ -5,7 +5,7 @@
   * Video (TBD)
   * Agenda
      * Update on TG schedule
-     * [Andes] Option E analysis.
+     * [Andes] Architectural Option E analysis.
 
 ### 2024/06/17  <a name="20240617"></a>
   * Slides(TBD)
