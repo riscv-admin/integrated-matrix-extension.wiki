@@ -8,7 +8,7 @@
      * [Jim] Architectural Option E analysis.
 
 ### 2024/06/17  <a name="20240617"></a>
-  * [Slides](Meetings/240617-IMETG.pdf)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240617-IMETG.pdf)
   * Video (TBD)
   * Agenda
      * Update on TG schedule
