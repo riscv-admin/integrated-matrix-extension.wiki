@@ -13,7 +13,7 @@
   * Agenda
      * Update on TG schedule
      * [[Unicamp] Notebook Revisiting CI under a datatype glass](https://colab.research.google.com/drive/1TGw2BgNmbv2rLj0cicEssIBN_9Kr-2HS?pli=1&usp=drive_fs)
-     * [Jose Moreira] Analysis of mixed data types in architectural Option C*.
+     * [[Jose Moreira] Analysis of mixed data types in architectural Option C*](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Option_C_Common_Type_Variant.pdf).
 
 ### 2024/06/03  <a name="20240603"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240603-IMETG.pdf)
