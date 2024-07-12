@@ -6,7 +6,7 @@
   * Agenda
      * TBD.
 
-### 2024/07/01 (Next) <a name="20240701"></a>
+### 2024/07/01 <a name="20240701"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/option-d.pdf)
   * [Video](https://zoom.us/rec/share/fZ3WKV6CWfCuqOZGPb9TOQ6hn7-mTRcLEfib9fguB5m-Rhhk460WqprGuSWs3oli.8OxKSckUVUqUcUj_?startTime=1719846098000)
   * Agenda
