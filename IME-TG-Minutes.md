@@ -8,7 +8,7 @@
 
 ### 2024/06/17  <a name="20240617"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240617-IMETG.pdf)
-  * [Video](https://zoom.us/rec/play/wGilelB8UnI1WUJfn1V0XZgsjUcEDhj0d6TI3HxX_OEiUnLVsfnPq3VQgvNb7Tp43HVaGUcFUVJUrF8y.fR87KflXBg5o0C5n?canPlayFromShare=true&from=share_recording_detail&startTime=1718632624000&componentName=rec-play&originRequestUrl=https%3A%2F%2Fzoom.us%2Frec%2Fshare%2FoUI2145yldstV2tOXshQ1_vbc3E80BBszhTbA-cULduautFE7DleYVZVYZnQKeNE.utNRT0F5LeRddHyc%3FstartTime%3D1718632624000)
+  * [Video](https://zoom.us/rec/share/-CCaZPlMGhjDQY0yXN4c79X2cmbz8lZH2Rx5mVnIUI-H6i76vRnDER5yNSMkDKI.CELip6KeKmZP62PG?startTime=1718636643000)
   * Agenda
      * Update on TG schedule
      * [[Unicamp] Notebook Revisiting CI under a datatype glass](https://colab.research.google.com/drive/1TGw2BgNmbv2rLj0cicEssIBN_9Kr-2HS?pli=1&usp=drive_fs)
