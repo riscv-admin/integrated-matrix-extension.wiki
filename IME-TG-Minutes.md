@@ -1,7 +1,7 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/07/01 (Next) <a name="20240701"></a>
-  * [Agenda](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/option-d.pdf)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/option-d.pdf)
   * [Video](https://zoom.us/rec/share/fZ3WKV6CWfCuqOZGPb9TOQ6hn7-mTRcLEfib9fguB5m-Rhhk460WqprGuSWs3oli.8OxKSckUVUqUcUj_?startTime=1719846098000)
   * Agenda
      * [Abel] Architectural Option D analysis.
