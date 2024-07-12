@@ -4,7 +4,7 @@
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/option-d.pdf)
   * [Video](https://zoom.us/rec/share/fZ3WKV6CWfCuqOZGPb9TOQ6hn7-mTRcLEfib9fguB5m-Rhhk460WqprGuSWs3oli.8OxKSckUVUqUcUj_?startTime=1719846098000)
   * Agenda
-     * [Abel] Architectural Option D analysis.
+     * [[Abel] Architectural Option D analysis](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/option-d.pdf).
 
 ### 2024/06/17  <a name="20240617"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240617-IMETG.pdf)
