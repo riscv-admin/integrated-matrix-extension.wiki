@@ -8,12 +8,12 @@
      * [Jose Moreira] Updates on Option C*
 
 ### 2024/07/15 <a name="20240715"></a>
-  * Slides (TBD)
+  * [Slides](TBD)
   * Video(TBD)
   * Agenda
      * Update on working groups and TG schedule
      * Revisiting options
-     * [Abel Bernabeu] Updates on Option D
+     * [[Abel Bernabeu] Updates on Option D](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/option-d%20v1.pdf)
   * Discussion
      * The group discussed the Computational Intensity (CI) scalability. Steven and Greg raised the point that one should consider the memory subsystem constraints. Phillip mentioned that this should not be a concern, given that the TG focus is on the IME ISA definition and that architecture implementation aspects should not be a matter of concern. Greg mentioned that architecture implementation aspects like memory and datapath width would constrain performance and might limit scalability. Erich claimed that even with the current memory subsystem, achieving very high CI (of the order of ~60) is possible for very large VLEIN like 16K. The group agreed that discussing other metrics would be useful. Abel presented updates on Option D. 
 
