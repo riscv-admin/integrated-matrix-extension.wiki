@@ -4,7 +4,10 @@
   * Slides (TBD)
   * Video(TBD)
   * Agenda
-     * TBD.
+     * Update on working groups and TG schedule
+     * Revisiting options
+     * [Abel Bernabeu] Updates on Option D
+     * [Jose Moreira] Updates on Option C*
 
 ### 2024/07/01 <a name="20240701"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/option-d.pdf)
