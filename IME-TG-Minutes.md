@@ -8,7 +8,7 @@
      * [Jose Moreira] Updates on Option C*
 
 ### 2024/07/15 <a name="20240715"></a>
-  * [Slides](TBD)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240715-IMETG.pdf)
   * Video(TBD)
   * Agenda
      * Update on working groups and TG schedule
