@@ -4,8 +4,9 @@
   * Slides (TBD)
   * Video(TBD)
   * Agenda
-     * Update on working groups and TG schedule
-     * [Jose Moreira] Updates on Option C*
+     * Update on TG schedule
+     * [Earl Killian] Proposal on IME architecture 
+     * [Jose Moreira] Updates on C* and D options
 
 ### 2024/07/15 <a name="20240715"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240715-IMETG.pdf)
