@@ -7,7 +7,7 @@
      * Update on TG schedule
      * [Guido] Quick overview on IME bounds
      * [Earl Killian] Proposal on IME architecture 
-     * [Jose Moreira] Updates on C* and D options
+     * [Jose Moreira] Updates on C* 
 
 ### 2024/07/15 <a name="20240715"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240715-IMETG.pdf)
