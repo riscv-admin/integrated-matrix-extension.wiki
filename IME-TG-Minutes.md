@@ -5,6 +5,7 @@
   * Video(TBD)
   * Agenda
      * Update on TG schedule
+     * [Guido] Quick overview on IME bounds
      * [Earl Killian] Proposal on IME architecture 
      * [Jose Moreira] Updates on C* and D options
 
