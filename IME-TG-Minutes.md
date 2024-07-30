@@ -8,7 +8,7 @@
      * [Guido] Quick overview on IME bounds
      * [[Earl Killian] Proposal on IME architecture](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Earl-Matrix.pdf) 
   * Discussion
-    Guido presented two propositions that prove that (a) CI is maximized when m = n; and (b) that the CI is limited by the number of available vector registers assigned as accumulators. Earl presented an engine model aiming at minimizing energy consumption and maximizing the CI. The model does not use vector registers and proposes a new set of ISA accumulator registers to perform matrix multiplication operations. Steven raised the point that since we are discussing a matrix operation engine we should also pay attention to other matrix operations which are very relevant to HPC workloads.  
+    Guido presented two propositions that prove that (a) CI is maximized when m = n; and (b) that the CI is limited by the number of available vector registers assigned as accumulators. Earl presented an engine model aiming at minimizing energy consumption and maximizing the CI. The model does not use vector registers and proposes a new set of ISA accumulator registers to perform matrix multiplication operations. Steve raised the point that since we are discussing a matrix operation engine, we should also pay attention to other matrix operations that are very relevant to HPC workloads.  
 
 ### 2024/07/15 <a name="20240715"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240715-IMETG.pdf)
