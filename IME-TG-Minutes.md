@@ -1,6 +1,6 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/07/22 (Next) <a name="2024072"></a>
+### 2024/07/29 (Next) <a name="2024072"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240722-IMETG.pdf)
   * [Video](https://zoom.us/rec/share/nEU6vnZ6FRf8Sz4-Hzl3fpQ5prhLNAN5ASti5ebLgoGCsLieMKB-q9xl_curb9wc.DaX4xtKnBzPaFeei?startTime=1722265452000)
   * Agenda
