@@ -1,11 +1,11 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/07/22 (Next) <a name="2024072"></a>
-  * Slides (TBD)
+  * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240722-IMETG.pdf)
   * [Video](https://zoom.us/rec/share/nEU6vnZ6FRf8Sz4-Hzl3fpQ5prhLNAN5ASti5ebLgoGCsLieMKB-q9xl_curb9wc.DaX4xtKnBzPaFeei?startTime=1722265452000)
   * Agenda
      * Update on TG schedule
-     * [Guido] Quick overview on IME bounds
+     * [[Guido] Quick overview on IME bounds](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240722-IMETG.pdf)
      * [[Earl Killian] Proposal on IME architecture](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Presentations/Architectures/Earl-Matrix.pdf) 
   * Discussion
     Guido presented two propositions that prove that (a) CI is maximized when m = n; and (b) that the CI is limited by the number of available vector registers assigned as accumulators. Earl presented an engine model aiming at minimizing energy consumption and maximizing the CI. The model does not use vector registers and proposes a new set of ISA accumulator registers to perform matrix multiplication operations. Steve raised the point that since we are discussing a matrix operation engine, we should also pay attention to other matrix operations that are very relevant to HPC workloads.  
