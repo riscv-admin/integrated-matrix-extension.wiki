@@ -1,6 +1,14 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
-### 2024/07/29 (Next) <a name="2024072"></a>
+### 2024/08/09 (Next) <a name="20240809"></a>
+  * [Slides](TBD)
+  * [Video](TBD)
+  * Agenda
+     * [[Steve Wallach] Matrix Accumulators and Memory Systems]()
+  * Discussion
+    TBD  
+
+### 2024/07/29 (Next) <a name="20240729"></a>
   * [Slides](https://github.com/riscv-admin/integrated-matrix-extension/blob/main/Meetings/240722-IMETG.pdf)
   * [Video](https://zoom.us/rec/share/nEU6vnZ6FRf8Sz4-Hzl3fpQ5prhLNAN5ASti5ebLgoGCsLieMKB-q9xl_curb9wc.DaX4xtKnBzPaFeei?startTime=1722265452000)
   * Agenda
