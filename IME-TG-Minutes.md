@@ -5,7 +5,7 @@
   * [Video]()
   * Agenda
      * [[Steve Wallach] Matrix Accumulators and Memory Systems]()
-  * Discussion
+  * Discussion:
     TBD  
 
 ### 2024/07/29 (Next) <a name="20240729"></a>
