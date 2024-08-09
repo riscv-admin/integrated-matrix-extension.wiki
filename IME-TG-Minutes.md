@@ -4,7 +4,7 @@
   * [Slides]()
   * [Video]()
   * Agenda
-     * Chair transition announcement and planning
+     * Transition announcement and planning
      * [[Steve Wallach] Matrix Accumulators and Memory Systems]()
   * Discussion:
     TBD  
