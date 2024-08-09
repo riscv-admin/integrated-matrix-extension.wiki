@@ -1,8 +1,8 @@
 [Back to TG](https://github.com/riscv-admin/integrated-matrix-extension/)
 
 ### 2024/08/09 (Next) <a name="20240809"></a>
-  * [Slides](TBD)
-  * [Video](TBD)
+  * [Slides: TBD]()
+  * [Video: TBD]()
   * Agenda
      * [[Steve Wallach] Matrix Accumulators and Memory Systems]()
   * Discussion
